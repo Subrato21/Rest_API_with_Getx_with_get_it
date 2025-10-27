@@ -1,0 +1,5 @@
+package com.example.get_it_getx_rest_api
+
+import io.flutter.embedding.android.FlutterActivity
+
+class MainActivity : FlutterActivity()
